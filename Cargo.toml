@@ -1,0 +1,12 @@
+[package]
+name = "some_more_options"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "For when one Option just isn't enough."
+repository = "https://github.com/coruscateor/some_more_options"
+homepage = "https://coruscateor.com/projects/some-more-options"
+keywords = ["option", "options", "thing", "things", "setting"]
+authors = ["Paul Saunders"]
+
+[dependencies]
